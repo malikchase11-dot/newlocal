@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Local Youth</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container">
+    <h1 class="brand">Local Youth</h1>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="profile_listings.html">Profiles</a>
+      <a href="create_edit_profile.html">Create</a>
+      <a id="authLink" href="auth.html">Login</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container hero">
+  <h2>Connecting local talent with opportunity</h2>
+  <p class="lead">Create a profile, showcase your skills, and connect with local employers and projects.</p>
+  <div class="actions">
+    <a class="btn" href="create_edit_profile.html">Create Profile</a>
+    <a class="btn btn-outline" href="profile_listings.html">Browse Profiles</a>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">© <span id="year"></span> Local Youth</div>
+</footer>
+
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Profile — Local Youth</title><link rel="stylesheet" href="styles.css"></head>
+<body>
+<header class="site-header">
+  <div class="container">
+    <h1 class="brand">Local Youth</h1>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="profile_listings.html">Profiles</a>
+      <a href="create_edit_profile.html">Create</a>
+      <a id="authLink3" href="auth.html">Login</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <div id="profileDetail" class="profile-detail"></div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">© <span id="year3"></span> Local Youth</div>
+</footer>
+
+<script src="scripts/app.js" defer></script>
+<script>document.getElementById('year3').textContent = new Date().getFullYear();</script>
+</body>
+</html>
